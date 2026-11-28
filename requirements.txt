@@ -1,0 +1,9 @@
+# Install PyTorch for the CUDA version of your GPU first,
+# e.g.  pip install torch --index-url https://download.pytorch.org/whl/cu121
+torch>=2.1
+numpy>=1.24
+casadi>=3.6         # NLP embedding and IPOPT (gates G5-G10)
+matplotlib>=3.7     # figures (optional)
+pytest>=7           # verification tests
+onnx>=1.15          # optional: ONNX latency of the policy (gate G9)
+onnxruntime>=1.17   # optional: ONNX latency of the policy (gate G9)

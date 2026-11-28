@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and the Zenodo record."
+title: "laser-deeponet-mpc: deep-learning-based MPC for laser thermal processing"
+type: software
+license: MIT
+repository-code: "https://github.com/SHalilovic/laser-deeponet-mpc"
+authors:
+  - family-names: Halilovic
+    given-names: Smajil
+    affiliation: "Technical University of Munich"
+  - family-names: Zhang
+    given-names: Yuchen
+    affiliation: "Stanford University"
+  - family-names: Tartakovsky
+    given-names: Daniel M.
+    affiliation: "Stanford University"
+# doi: 10.5281/zenodo.XXXXXXX      (add the reserved Zenodo DOI)
+preferred-citation:
+  type: article
+  title: "Model predictive control for laser thermal processing: operator learning, closed-loop validation, and out-of-distribution analysis"
+  authors:
+    - family-names: Halilovic
+      given-names: Smajil
+    - family-names: Zhang
+      given-names: Yuchen
+    - family-names: Tartakovsky
+      given-names: Daniel M.
+  journal: "Journal of Computational Physics"
+  notes: "Submitted"

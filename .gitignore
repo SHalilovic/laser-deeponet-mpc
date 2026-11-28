@@ -1,0 +1,18 @@
+# data, models and results come from the Zenodo archives (see README)
+/data/
+/data_o3/
+/data_o4/
+/data_o5/
+/runs/
+/results/
+/models/
+/policies/
+/logs/
+/jobs/
+/ref_*
+/OPTION
+/SHA256SUMS_*.txt
+/paper/output/
+__pycache__/
+*.pyc
+.pytest_cache/

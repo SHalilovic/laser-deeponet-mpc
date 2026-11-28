@@ -15,7 +15,7 @@ the learned real-time controller with its safety filter, and the scripts that pr
 the paper.
 
 The training data, the trained models and the results of all computations, including the logs of every
-closed-loop run, are archived on Zenodo: **DOI [to be added]**.
+closed-loop run, are archived on Zenodo (DOI [10.5281/zenodo.24638018](https://doi.org/10.5281/zenodo.24638018)).
 
 ## Contents
 
@@ -47,7 +47,8 @@ The results were computed with Python 3.12, PyTorch 2.7, NumPy 1.26, CasADi 3.8.
 
 ## Data, models and results
 
-Download the three archives from Zenodo and unpack them into the repository root:
+Download the three archives from the [Zenodo record](https://doi.org/10.5281/zenodo.24638018) and unpack them into
+the repository root:
 
 | Archive | Content | Unpacked into |
 |---|---|---|

@@ -14,7 +14,7 @@ authors:
   - family-names: Tartakovsky
     given-names: Daniel M.
     affiliation: "Stanford University"
-# doi: 10.5281/zenodo.XXXXXXX      (add the reserved Zenodo DOI)
+doi: "10.5281/zenodo.24638018"
 preferred-citation:
   type: article
   title: "Model predictive control for laser thermal processing: operator learning, closed-loop validation, and out-of-distribution analysis"
